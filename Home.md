@@ -57,7 +57,7 @@ El usuario tendrá otra vez la opción de seguir realizando más operaciones, co
 -En caso de elegir la opción 3, el programa le pedirá la cantidad de dinero que desea recibir en su cuenta, y le volverá a salir su salgo actual a continuación. En caso de querer comprobarlo, solo tendrá que elegir la opción 1 para saber su saldo actual, ya que el programa vuelve al menú de opciones.
 FOTO PRESTAMO
 -Si desea cambiar su PIN, solo tendrá que elegir la opción 4, donde le pedirá su PIN actual, con un máximo de 3 intentos, en el caso de haber introducido mal dicho PIN 3 veces el programa se cerrará. En cambio, si lo introduce bien su actual PIN, se le pedirá que ponga un nuevo PIN un número de dos veces, para comprobar que es ese el que desea tener, y se realiza dicha acción correctamente. 
-Introducimos la función `int Numpin(int n)` para introducir un PIN de 4 dígitos. 
+Introducimos la función `int Numpin(int n)` para introducir un PIN de 4 dígitos y el DNI de 8 dígitos. 
 ```
 int Numpin(int n){
 	int pin2=0;
