@@ -24,4 +24,40 @@ FOTO DE UNA FILA DEL FICHERO(LA DEL USUARIO QUE SE ACABE DE CREAR)
 -Inicio de sesión: el programa pedirá los campos de nombre de usuario y PIN y comprobará si los datos introducidos por teclado coinciden con alguna de las líneas de nuestro fichero “clientes.txt”. En el caso de coincidir aparecerá un banner de bienvenida; de lo contrario, si la entrada por teclado no coincide con ninguna de las filas del fichero repetirá el proceso de inicio de sesión un máximo de tres veces. Después de los tres intentos volverá a la opción de elegir Registro o Inicio de sesión.
 FOTO INICIO DE SESIÓN(NOMBRE Y PIN)
 FOTO BANNER  BIENVENIDOS
-* En segundo lugar se imprimirá el menú de opciones
+* En segundo lugar se imprimirá el menú de opciones, que le hemos asignado la función `int menu()` 
+```
+int menu(){
+	int opcion;
+	
+	printf("\n");
+	printf("\n"); 
+    	printf("\n");
+    	printf("\n");  
+	printf("                                                      Introduzca una opcion\n");
+	printf("\n");
+	printf("                                                      1.Saldo actual.\n");
+	printf("                                                      2.Transferencias.\n");
+	printf("                                                      3.Prestamos.\n");
+	printf("                                                      4.Cambiar PIN.\n");
+	printf("                                                      5.Cerrar sesion.\n");
+	fflush(stdin);
+	scanf("%i", &opcion);
+	return opcion;
+}
+```
+ la cual consta de 5 opciones como se muestra a continuación:
+FOTO DEL MENU
+
+-En el caso que el usuario decida la primera opción, le saldrá por pantalla su saldo actual, a continuación, le vuelve a llevar al menú de opciones por si desea realizar otra operación. 
+FOTO DEL SALDO ACTUAL
+-Si elige realizar una transferencia, le aparecerán por pantalla los diferentes usuarios a los que puede realizar dicha transferencia, estos usuarios han sido previamente introducidos en un fichero llamado clientes.txt, una vez introducido el usuario, deberá introducir la cantidad de dinero que desea ingresarle, esta transferencia se realizará con éxito siempre y cuando el usuario disponga en su cuenta dicha cantidad, en el caso de no tenerlo, podrá introducir una nueva cantidad.
+FOTO DE LA TRANSFERENCIA
+Al realizar dicha transferencia le aparecerá un mensaje con su saldo actual.
+El usuario tendrá otra vez la opción de seguir realizando más operaciones, como pedir un préstamo al banco o cambiar su número PIN entre otras.
+-En caso de elegir la opción 3, el programa le pedirá la cantidad de dinero que desea recibir en su cuenta, y le volverá a salir su salgo actual a continuación. En caso de querer comprobarlo, solo tendrá que elegir la opción 1 para saber su saldo actual, ya que el programa vuelve al menú de opciones.
+FOTO PRESTAMO
+-Si desea cambiar su PIN, solo tendrá que elegir la opción 4, donde le pedirá su PIN actual, con un máximo de 3 intentos, en el caso de haber introducido mal dicho PIN 3 veces el programa se cerrará. En cambio, si lo introduce bien su actual PIN, se le pedirá que ponga un nuevo PIN un número de dos veces, para comprobar que es ese el que desea tener, y se realiza dicha acción correctamente. 
+FOTO DEL PIN
+-Si el usuario ya no desea realizar más operaciones, siempre tendrá la opción de cerrar sesión y salir del programa.
+FOTO CERRAR 
+
