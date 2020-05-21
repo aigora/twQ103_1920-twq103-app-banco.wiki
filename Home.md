@@ -12,7 +12,14 @@ A continuación, adjuntamos un diagrama que explica el funcionamiento de nuestro
 * Iniciar sesión de los usuarios.                                                                                                * Ver el saldo actual.                                                                                                                                                             * Realizar una transferencia a cualquiera de los usuarios de la aplicación.                                                                        * Pedir un préstamo al banco.                                                                                               * Cambiar el PIN.                                                                                                         * Realizar una actualización rápida de cualquier cambio.
 * Cerrar sesión si el usuario lo desea.                                                   
 
-**3.**	**Ejemplo del programa:**
+**3.**	**Uso de librerías y otros recursos:**
+-Usamos la librería ` #include <stdlib.h>` para cambiar el color del texto a la hora de ejecutar el programa, dentro del código del programa en la función main se intorduce `system("color 6")`. Nosotras hemos usado "color 6" ya que queríamos que las letras estuviesen en un tono amarillo, y pegase con el logo. 
+Con la misma librería podemos borrar la pantalla escribiendo dentro del main ` system("cls")`.
+-Usamos la librería `#include <Windows.h>` para esperar un subproceso durante un tiempo específico, y escribimos dentro del main `Sleep(3000)`, en este caso hemos puesto 3000, pero este número puede variar dependiendo de lo que desees.
+-Usamos la librería `#include <string.h>` para comparar cadenas de caracteres con un strcmp, como en el siguiente ejemplo: `Uexistente=strcmp(cuenta[n].usuario, cuenta[j].usuario);`
+-Para limpiar el buffer usamos el ` fflush(stdin)` 
+
+**4.**	**Ejemplo del programa:**
 * En un primer momento, el programa tiene dos opciones, registro de un nuevo usuario o iniciar sesión.                                                                                          
 FOTO INICIO O REGISTRO
 -Registro de usuario: el programa irá imprimiendo una serie de campos, que deberán ser rellenados para que el programa continue con el registro. Los campos serán los siguientes: nombre de usuario, nombre, apellidos, DNI y un PIN. Cada vez que uno de los campos no sea introducido correctamente el propio programa repetirá el proceso de dicho campo hasta que este sea introducido como se pide.
