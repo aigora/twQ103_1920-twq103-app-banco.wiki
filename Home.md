@@ -1,10 +1,10 @@
 Welcome to the twQ103_1920-twq103-app-banco wiki!
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/logo.png)
 
-**1.**	**Introducción:** nuestro proyecto consiste en una aplicación de un banco que contara con múltiples funciones a disposición de todo aquel que cuente con un usuario en nuestra App. 
+**1.**	**Introducción:** nuestro proyecto consiste en una aplicación de un banco que contará con múltiples funciones a disposición de todo aquel que cuente con un usuario en nuestra App. 
 En un primer momento, el programa ofrece la opción de registro o inicio de sesión. Todos los usuarios se irán guardando en un fichero “clientes.txt”.
-Una vez introducido el usuario el cliente tendrá acceso al resto de funciones del programa. Entre las que están, comprobar el saldo actual, realizar transferencias, pedir un préstamo, cambiar su pin o cerrar sesión.
-A continuación, adjuntamos un diagrama que explica el funcionamiento de nuestro trabajo. 
+Una vez introducido el usuario, el cliente tendrá acceso al resto de funciones del programa. Entre las que están: comprobar el saldo actual, realizar transferencias, pedir un préstamo, cambiar su pin o cerrar sesión.
+A continuación, adjuntamos un diagrama que explica el funcionamiento del trabajo. 
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/DIAGRAMA%20INFOR1.png)
 
 **2.**	**Objetivos:**                                      
