@@ -8,8 +8,13 @@ A continuación, adjuntamos un diagrama que explica el funcionamiento de nuestro
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/DIAGRAMA%20INFOR1.png)
 
 **2.**	**Objetivos:**                                      
-* Realizar un registro de los clientes.   
-* Iniciar sesión de los usuarios.                                                                                                * Ver el saldo actual.                                                                                                                                                             * Realizar una transferencia a cualquiera de los usuarios de la aplicación.                                                                        * Pedir un préstamo al banco.                                                                                               * Cambiar el PIN.                                                                                                         * Realizar una actualización rápida de cualquier cambio.
+* Realizar un registro de los clientes.
+* Iniciar sesión de los usuarios.
+* Ver el saldo actual.
+* Realizar una transferencia a cualquiera de los usuarios de la aplicación.
+* Pedir un préstamo al banco.
+* Cambiar el PIN.
+* Realizar una actualización rápida de cualquier cambio.
 * Cerrar sesión si el usuario lo desea.                                                   
 
 **3.**	**Uso de librerías y otros recursos:**
