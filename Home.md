@@ -24,19 +24,8 @@ Con la misma librería podemos borrar la pantalla escribiendo dentro del main ` 
 -Usamos la librería `#include <string.h>` para comparar cadenas de caracteres con un strcmp, como en el siguiente ejemplo: `Uexistente=strcmp(cuenta[n].usuario, cuenta[j].usuario);`
 -Para limpiar el buffer usamos el ` fflush(stdin)` 
 
-**4.**	**Ejemplo del programa:**
-* En un primer momento, el programa tiene dos opciones, registro de un nuevo usuario o iniciar sesión.                                                                                          
-FOTO INICIO O REGISTRO
--Registro de usuario: el programa irá imprimiendo una serie de campos, que deberán ser rellenados para que el programa continue con el registro. Los campos serán los siguientes: nombre de usuario, nombre, apellidos, DNI y un PIN. Cada vez que uno de los campos no sea introducido correctamente el propio programa repetirá el proceso de dicho campo hasta que este sea introducido como se pide.
-También se le pedirá al usuario que introduzca el saldo que quiere tener disponible en la App.
-Una vez finalizado el registro los datos de nombre de usuario, PIN y saldo serán introducidos en el fichero “clientes.txt”.
-FOTO REGISTRO USUARIO.
-FOTO CUANTO DINERO QUIERE TENER.
-FOTO DE UNA FILA DEL FICHERO(LA DEL USUARIO QUE SE ACABE DE CREAR)
--Inicio de sesión: el programa pedirá los campos de nombre de usuario y PIN y comprobará si los datos introducidos por teclado coinciden con alguna de las líneas de nuestro fichero “clientes.txt”. En el caso de coincidir aparecerá un banner de bienvenida; de lo contrario, si la entrada por teclado no coincide con ninguna de las filas del fichero repetirá el proceso de inicio de sesión un máximo de tres veces. Después de los tres intentos volverá a la opción de elegir Registro o Inicio de sesión.
-FOTO INICIO DE SESIÓN(NOMBRE Y PIN)
-FOTO BANNER  BIENVENIDOS
-* En segundo lugar se imprimirá el menú de opciones, que le hemos asignado la función `int menu()` 
+**4.**	**Funciones y ficheros:**
+En primer lugar, hemos asignado la función `int menu()` para que muestre el menú de opciones en diversas ocasiones sin que ocupe gran espacio en le programa y no sea redundante.
 ```
 int menu(){
 	int opcion;
@@ -57,19 +46,7 @@ int menu(){
 	return opcion;
 }
 ```
- la cual consta de 5 opciones como se muestra a continuación:
-FOTO DEL MENU
-
--En el caso que el usuario decida la primera opción, le saldrá por pantalla su saldo actual, a continuación, le vuelve a llevar al menú de opciones por si desea realizar otra operación. 
-FOTO DEL SALDO ACTUAL
--Si elige realizar una transferencia, le aparecerán por pantalla los diferentes usuarios a los que puede realizar dicha transferencia, estos usuarios han sido previamente introducidos en un fichero llamado clientes.txt, una vez introducido el usuario, deberá introducir la cantidad de dinero que desea ingresarle, esta transferencia se realizará con éxito siempre y cuando el usuario disponga en su cuenta dicha cantidad, en el caso de no tenerlo, podrá introducir una nueva cantidad.
-FOTO DE LA TRANSFERENCIA
-Al realizar dicha transferencia le aparecerá un mensaje con su saldo actual.
-El usuario tendrá otra vez la opción de seguir realizando más operaciones, como pedir un préstamo al banco o cambiar su número PIN entre otras.
--En caso de elegir la opción 3, el programa le pedirá la cantidad de dinero que desea recibir en su cuenta, y le volverá a salir su salgo actual a continuación. En caso de querer comprobarlo, solo tendrá que elegir la opción 1 para saber su saldo actual, ya que el programa vuelve al menú de opciones.
-FOTO PRESTAMO
--Si desea cambiar su PIN, solo tendrá que elegir la opción 4, donde le pedirá su PIN actual, con un máximo de 3 intentos, en el caso de haber introducido mal dicho PIN 3 veces el programa se cerrará. En cambio, si lo introduce bien su actual PIN, se le pedirá que ponga un nuevo PIN un número de dos veces, para comprobar que es ese el que desea tener, y se realiza dicha acción correctamente. 
-Introducimos la función `int Contar(int n)` para introducir un PIN de 4 dígitos y el DNI de 8 dígitos. 
+Además, contamos con la función `int Contar(int n)` para introducir un PIN de 4 dígitos y el DNI de 8 dígitos. 
 ```
 int Contar(int n){
 	int pin2=0;
@@ -82,6 +59,32 @@ int Contar(int n){
 	return pin2;
 }
 ```
+
+**5.**	**Ejemplo del programa:**
+* En un primer momento, el programa tiene dos opciones, registro de un nuevo usuario o iniciar sesión.                                                                                          
+FOTO INICIO O REGISTRO
+-Registro de usuario: el programa irá imprimiendo una serie de campos, que deberán ser rellenados para que el programa continue con el registro. Los campos serán los siguientes: nombre de usuario, nombre, apellidos, DNI y un PIN. Cada vez que uno de los campos no sea introducido correctamente el propio programa repetirá el proceso de dicho campo hasta que este sea introducido como se pide.
+También se le pedirá al usuario que introduzca el saldo que quiere tener disponible en la App.
+Una vez finalizado el registro los datos de nombre de usuario, PIN y saldo serán introducidos en el fichero “clientes.txt”.
+FOTO REGISTRO USUARIO.
+FOTO CUANTO DINERO QUIERE TENER.
+FOTO DE UNA FILA DEL FICHERO(LA DEL USUARIO QUE SE ACABE DE CREAR)
+-Inicio de sesión: el programa pedirá los campos de nombre de usuario y PIN y comprobará si los datos introducidos por teclado coinciden con alguna de las líneas de nuestro fichero “clientes.txt”. En el caso de coincidir aparecerá un banner de bienvenida; de lo contrario, si la entrada por teclado no coincide con ninguna de las filas del fichero repetirá el proceso de inicio de sesión un máximo de tres veces. Después de los tres intentos volverá a la opción de elegir Registro o Inicio de sesión.
+FOTO INICIO DE SESIÓN(NOMBRE Y PIN)
+FOTO BANNER  BIENVENIDOS
+* En segundo lugar se imprimirá el menú de opciones, el cual consta de 5 opciones como se muestra a continuación:
+FOTO DEL MENU
+
+-En el caso que el usuario decida la primera opción, le saldrá por pantalla su saldo actual, a continuación, le vuelve a llevar al menú de opciones por si desea realizar otra operación. 
+FOTO DEL SALDO ACTUAL
+-Si elige realizar una transferencia, le aparecerá por pantalla los diferentes usuarios a los que puede realizar dicha transferencia, estos usuarios han sido previamente introducidos en un fichero llamado clientes.txt. Una vez introducido el usuario, deberá introducir la cantidad de dinero que desea ingresarle, esta transferencia se realizará con éxito siempre y cuando el usuario disponga en su cuenta dicha cantidad, en el caso de no tenerlo, podrá introducir una nueva cantidad.
+FOTO DE LA TRANSFERENCIA
+Al realizar dicha transferencia le aparecerá un mensaje con su saldo actual.
+El usuario tendrá otra vez la opción de seguir realizando más operaciones, como pedir un préstamo al banco o cambiar su número PIN entre otras.
+-En caso de elegir la opción 3, el programa le pedirá la cantidad de dinero que desea recibir en su cuenta, y le volverá a salir su salgo actual a continuación. En caso de querer comprobarlo, solo tendrá que elegir la opción 1 para saber su saldo actual, ya que el programa vuelve al menú de opciones.
+FOTO PRESTAMO
+-Si desea cambiar su PIN, solo tendrá que elegir la opción 4, donde le pedirá su PIN actual, con un máximo de 3 intentos, en el caso de haber introducido mal dicho PIN 3 veces, el programa se cerrará. En cambio, si es introducido correctamente, se le pedirá que ponga un nuevo PIN un número de dos veces para comprobar que es ese el que desea tener, y se realizará dicha acción. 
+
 FOTO DEL PIN
 -Si el usuario ya no desea realizar más operaciones, siempre tendrá la opción de cerrar sesión y salir del programa.
 FOTO CERRAR 
