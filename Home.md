@@ -82,7 +82,8 @@ También se le pedirá al usuario que introduzca el saldo que quiere tener dispo
 Una vez finalizado el registro los datos de nombre de usuario, PIN y saldo serán introducidos en el fichero “clientes.txt”.
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO2_registro.PNG)
 
-FOTO DE UNA FILA DEL FICHERO(LA DEL USUARIO QUE SE ACABE DE CREAR)
+![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO8_ficheroinicial.png)
+
 -Inicio de sesión: el programa pedirá los campos de nombre de usuario y PIN y comprobará si los datos introducidos por teclado coinciden con alguna de las líneas de nuestro fichero “clientes.txt”. En el caso de coincidir aparecerá un banner de bienvenida; de lo contrario, si la entrada por teclado no coincide con ninguna de las filas del fichero repetirá el proceso de inicio de sesión un máximo de tres veces. Después de los tres intentos volverá a la opción de elegir Registro o Inicio de sesión.
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO3_inicio.PNG)
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO4_bienvenida.PNG)
@@ -91,15 +92,22 @@ FOTO DE UNA FILA DEL FICHERO(LA DEL USUARIO QUE SE ACABE DE CREAR)
 
 -En el caso que el usuario decida la primera opción, le saldrá por pantalla su saldo actual, a continuación, le vuelve a llevar al menú de opciones por si desea realizar otra operación. 
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO6_menusaldo.PNG)
--Si elige realizar una transferencia, le aparecerá por pantalla los diferentes usuarios a los que puede realizar dicha transferencia, estos usuarios han sido previamente introducidos en un fichero llamado clientes.txt. Una vez introducido el usuario, deberá introducir la cantidad de dinero que desea ingresarle, esta transferencia se realizará con éxito siempre y cuando el usuario disponga en su cuenta dicha cantidad, en el caso de no tenerlo, podrá introducir una nueva cantidad.
-FOTO DE LA TRANSFERENCIA
-Al realizar dicha transferencia le aparecerá un mensaje con su saldo actual.
+-Si elige realizar una transferencia, le aparecerá por pantalla los diferentes usuarios a los que puede realizar dicha transferencia, estos usuarios han sido previamente introducidos en un fichero llamado clientes.txt. Una vez introducido el usuario, deberá introducir la cantidad de dinero que desea ingresarle, esta transferencia se realizará con éxito siempre y cuando el usuario disponga en su cuenta dicha cantidad, en el caso de no tenerlo, podrá introducir una nueva cantidad. Al realizar dicha transferencia le aparecerá un mensaje con su saldo actual.
+![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO9_transferencia.png)
+En el fichero se guarda de la siguiente manera:
+![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO10_ficherotransferencia.png)
+
 El usuario tendrá otra vez la opción de seguir realizando más operaciones, como pedir un préstamo al banco o cambiar su número PIN entre otras.
 -En caso de elegir la opción 3, el programa le pedirá la cantidad de dinero que desea recibir en su cuenta, y le volverá a salir su salgo actual a continuación. En caso de querer comprobarlo, solo tendrá que elegir la opción 1 para saber su saldo actual, ya que el programa vuelve al menú de opciones.
-FOTO PRESTAMO
--Si desea cambiar su PIN, solo tendrá que elegir la opción 4, donde le pedirá su PIN actual, con un máximo de 3 intentos, en el caso de haber introducido mal dicho PIN 3 veces, el programa se cerrará. En cambio, si es introducido correctamente, se le pedirá que ponga un nuevo PIN un número de dos veces para comprobar que es ese el que desea tener, y se realizará dicha acción. 
+![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO11_prestamo.png)
+En el fichero se guarda de la siguiente manera:
+![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO12_ficheroprestamo.png)
 
-FOTO DEL PIN
+-Si desea cambiar su PIN, solo tendrá que elegir la opción 4, donde le pedirá su PIN actual, con un máximo de 3 intentos, en el caso de haber introducido mal dicho PIN 3 veces, el programa se cerrará. En cambio, si es introducido correctamente, se le pedirá que ponga un nuevo PIN un número de dos veces para comprobar que es ese el que desea tener, y se realizará dicha acción. 
+![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO13_cambioPIN.png)
+En el fichero se guarda de la siguiente manera:
+![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO14_ficherocambioPIN.png)
+
 -Si el usuario ya no desea realizar más operaciones, siempre tendrá la opción de cerrar sesión y salir del programa.
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO7_cerrarsesion.PNG)
 
