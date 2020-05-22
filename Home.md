@@ -22,12 +22,12 @@ A continuación, adjuntamos un diagrama que explica el funcionamiento del trabaj
 
 **3.**	**Uso de librerías y otros recursos:**
 
--Usamos la librería ` #include <stdlib.h>` para cambiar el color del texto a la hora de ejecutar el programa, dentro del código del programa, en la función main se intorduce `system("color 6")`. Nosotras hemos usado "color 6" ya que queríamos que las letras estuviesen en un tono amarillo, y pegase con el logo. 
+-Hemos usado la librería ` #include <stdlib.h>` para cambiar el color del texto a la hora de ejecutar el programa, dentro del código del programa, en la función main se intorduce `system("color 6")`. Nosotras hemos usado "color 6" ya que queríamos que las letras estuviesen en un tono amarillo, y pegase con el logo. 
 Con la misma librería podemos borrar la pantalla escribiendo dentro del main ` system("cls")`.
 
--Usamos la librería `#include <Windows.h>` para esperar un subproceso durante un tiempo específico, y escribimos dentro del main `Sleep(3000)`, en este caso hemos puesto 3000, pero este número puede variar dependiendo de lo que desees.
+-Incluimos la librería `#include <Windows.h>` para esperar un subproceso durante un tiempo específico, y escribimos dentro del main `Sleep(3000)`, en este caso hemos puesto 3000, pero este número puede variar dependiendo del tiempo que queramos que espere entre una impresión del programa y otra.
 
--Usamos la librería `#include <string.h>` para comparar cadenas de caracteres con un strcmp, como en el siguiente ejemplo: `Uexistente=strcmp(cuenta[n].usuario, cuenta[j].usuario);`
+-Utilizamos la librería `#include <string.h>` para comparar cadenas de caracteres con un strcmp, como en el siguiente ejemplo: `Uexistente=strcmp(cuenta[n].usuario, cuenta[j].usuario);`
 
 -Para limpiar el buffer usamos el ` fflush(stdin)` 
 
@@ -82,6 +82,42 @@ void banner(){
 
 }
 ```
+Con respecto al fichero, creamos un fichero al que nombramos como `clientes.txt` donde se almacenan los datos en filas y columnas. Cada uno de los usuarios cuenta con una linea en el fichero en el que están almacenados los datos de su nombre de usuario, su PIN y la cantidad de dinero que tiene disponible. 
+```
+Mariafer 1515 695.00
+cova 1111 500.00
+carlota 2222 700.00
+sonia 3333 300.00
+raquel 3456 345.89
+```
+En nuestro programa, el fichero se abre al principio `pfichero = fopen("clientes.txt", "r")`, usamos el siguiente código en el caso de que no exista ningún fichero clientes.txt en nuestro dispositivo.
+``` 
+	if(pfichero == NULL){
+		printf("     No se ha podido abrir el fichero\n");
+		return -1;
+	} 
+```
+En caso de seleccionar registro el programa creara un nuevo usuario en el fichero usando un fprintf para crear una nueva linea en el fichero.
+`fprintf(pfichero,"%s %d %.2f\n", cuenta[n].usuario, cuenta[n].pin, cuenta[n].dinero)`  
+En el caso de haber elegido la opción de inicio de sesión el programa comprobará con un strcmp que los campos introducidos por teclado coinciden con algunos de los usuarios ya creados en la App. 
+Más tarde, con cada una de las opciones del menú, los datos del fichero se irán imprimiendo por pantalla o modificando.
+En el caso de elegir la opción de saldo actual, el fichero leerá la cantidad de dinero disponible en la cuenta del usuario que anteriormente ha iniciado sesión. `printf("     Su saldo actual es: %f\n", cuenta[n].dinero)` 
+En la opción de Transferencias, el programa abrirá el fichero y leerá los nombres de usuario de todos los clientes que están en posesión de una cuenta para que así el usuario que ha iniciado sesión pueda elegir a quién realizar una transferencia.
+```
+				printf("     Introduzca el nombre de USUARIO al que desea realizar una tranferencia:\n");			
+					gets(transferencia);
+					for(k=0; k<contador; k++){
+						encontradoT=strcmp(transferencia, cuenta[k].usuario);
+						if(encontradoT==0)
+							break;
+					}
+```
+Además  en esta opción realizara un cambio en el fichero del usuario que está realizando la transferencia y en el usuario seleccionado. `cuenta[n].dinero=cuenta[n].dinero-dineroT`, `cuenta[k].dinero=cuenta[k].dinero+dineroT`
+En el caso de seleccionar la opción de préstamo, la columna de saldo del usuario cambiará de la siguiente manera. `cuenta[n].dinero += dinerosum`
+En la opción de cambio de PIN la columna de PIN del usuario se verá alterada por el nuevo PIN introducido por pantalla.
+`cuenta[n].pin=PinNuevo`
+Por último, la última opción es la de cerrar sesión  en la que además de finalizar el programa se cerrara el fichero. `fclose(pfichero)`
+
 **5.**	**Ejemplo del programa:**
 * En un primer momento, el programa tiene dos opciones, registro de un nuevo usuario o iniciar sesión.   
                                                                                        
