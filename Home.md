@@ -111,7 +111,7 @@ En el fichero se irán guardando de la siguiente manera:
 
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO6_menusaldo.PNG)
 
--Si elige realizar una transferencia, le aparecerá por pantalla los diferentes usuarios a los que puede realizar dicha transferencia, estos usuarios han sido previamente introducidos en un fichero llamado clientes.txt. Una vez introducido el usuario, deberá introducir la cantidad de dinero que desea ingresarle, esta transferencia se realizará con éxito siempre y cuando el usuario disponga en su cuenta dicha cantidad, en el caso de no tenerlo, podrá introducir una nueva cantidad. Al realizar dicha transferencia le aparecerá un mensaje con su saldo actual.
+-Si elige realizar una transferencia, le aparecerá por pantalla los diferentes usuarios a los que puede realizar la transferencia. Estos usuarios han sido previamente introducidos en el fichero clientes.txt. Una vez introducido el usuario, deberá decir que cantidad de dinero desea ingresarle, esta transferencia se realizará con éxito siempre y cuando el usuario disponga en su cuenta dicha cantidad, en el caso de no tenerlo, podrá introducir una cantidad nueva. Al realizar la transferencia le aparecerá un mensaje con su saldo actual.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO9_transferencia.png)
 
