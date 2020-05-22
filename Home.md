@@ -2,6 +2,7 @@ Welcome to the twQ103_1920-twq103-app-banco wiki!
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/logo.png)
 
 **1.**	**Introducción:** 
+
 Nuestro proyecto consiste en una aplicación de un banco que contará con múltiples funciones a disposición de todo aquel que cuente con un usuario en nuestra App. 
 En un primer momento, el programa ofrece la opción de registro o inicio de sesión. Todos los usuarios se irán guardando en un fichero “clientes.txt”.
 Una vez introducido el usuario, el cliente tendrá acceso al resto de funciones del programa. Entre las que están: comprobar el saldo actual, realizar transferencias, pedir un préstamo, cambiar su pin o cerrar sesión.
@@ -20,6 +21,7 @@ A continuación, adjuntamos un diagrama que explica el funcionamiento del trabaj
 * Cerrar sesión si el usuario lo desea.                                                   
 
 **3.**	**Uso de librerías y otros recursos:**
+
 -Usamos la librería ` #include <stdlib.h>` para cambiar el color del texto a la hora de ejecutar el programa, dentro del código del programa, en la función main se intorduce `system("color 6")`. Nosotras hemos usado "color 6" ya que queríamos que las letras estuviesen en un tono amarillo, y pegase con el logo. 
 Con la misma librería podemos borrar la pantalla escribiendo dentro del main ` system("cls")`.
 
