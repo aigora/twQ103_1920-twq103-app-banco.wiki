@@ -59,7 +59,21 @@ int Contar(int n){
 	return pin2;
 }
 ```
+Por último, nos encontramos con la función `void banner()`, para que aparezca en cada encabezado del programa sin tener que escribirlo en numerosas ocasiones.
+```
+void banner(){
+    printf("\n");
+    printf("\n"); 
+    printf("\n");
+    printf("\n");   
+	printf("------------------------------------------------------------------------------------------------------------------------\n");
+	printf("                                                      BANABANK\n");	
+	printf("------------------------------------------------------------------------------------------------------------------------\n");
+	printf("\n");   
+	printf("------------------------------------------------------------------------------------------------------------------------\n");
 
+}
+```
 **5.**	**Ejemplo del programa:**
 * En un primer momento, el programa tiene dos opciones, registro de un nuevo usuario o iniciar sesión.                                                                                          
 FOTO INICIO O REGISTRO
