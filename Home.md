@@ -18,7 +18,7 @@ A continuación, adjuntamos un diagrama que explica el funcionamiento del trabaj
 * Cerrar sesión si el usuario lo desea.                                                   
 
 **3.**	**Uso de librerías y otros recursos:**
--Usamos la librería ` #include <stdlib.h>` para cambiar el color del texto a la hora de ejecutar el programa, dentro del código del programa en la función main se intorduce `system("color 6")`. Nosotras hemos usado "color 6" ya que queríamos que las letras estuviesen en un tono amarillo, y pegase con el logo. 
+-Usamos la librería ` #include <stdlib.h>` para cambiar el color del texto a la hora de ejecutar el programa, dentro del código del programa, en la función main se intorduce `system("color 6")`. Nosotras hemos usado "color 6" ya que queríamos que las letras estuviesen en un tono amarillo, y pegase con el logo. 
 Con la misma librería podemos borrar la pantalla escribiendo dentro del main ` system("cls")`.
 -Usamos la librería `#include <Windows.h>` para esperar un subproceso durante un tiempo específico, y escribimos dentro del main `Sleep(3000)`, en este caso hemos puesto 3000, pero este número puede variar dependiendo de lo que desees.
 -Usamos la librería `#include <string.h>` para comparar cadenas de caracteres con un strcmp, como en el siguiente ejemplo: `Uexistente=strcmp(cuenta[n].usuario, cuenta[j].usuario);`
