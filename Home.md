@@ -46,7 +46,7 @@ int menu(){
 	return opcion;
 }
 ```
-Además, contamos con la función `int Contar(int n)` para introducir un PIN de 4 dígitos y el DNI de 8 dígitos. 
+Además, contamos con la función `int Contar(int n)` para introducir un PIN de 4 dígitos y el DNI de 8 dígitos, la cual se encarga de contar el número de caracteres introducidos, que tiene que coincidir con el que le pedimos por pantalla. 
 ```
 int Contar(int n){
 	int pin2=0;
