@@ -93,6 +93,8 @@ Una vez finalizado el registro los datos de nombre de usuario, PIN y saldo será
 
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO2_registro.PNG)
 
+En el fichero se irán guardando de la siguiente manera:
+
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO8_ficheroinicial.png)
 
 -Inicio de sesión: el programa pedirá los campos de nombre de usuario y PIN y comprobará si los datos introducidos por teclado coinciden con alguna de las líneas de nuestro fichero “clientes.txt”. En el caso de coincidir aparecerá un banner de bienvenida; de lo contrario, si la entrada por teclado no coincide con ninguna de las filas del fichero repetirá el proceso de inicio de sesión un máximo de tres veces. Después de los tres intentos volverá a la opción de elegir Registro o Inicio de sesión.
