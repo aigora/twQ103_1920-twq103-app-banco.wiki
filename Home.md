@@ -116,7 +116,7 @@ Además  en esta opción realizara un cambio en el fichero del usuario que está
 En el caso de seleccionar la opción de préstamo, la columna de saldo del usuario cambiará de la siguiente manera. `cuenta[n].dinero += dinerosum`
 En la opción de cambio de PIN la columna de PIN del usuario se verá alterada por el nuevo PIN introducido por pantalla.
 `cuenta[n].pin=PinNuevo`
-Por último, la última opción es la de cerrar sesión  en la que además de finalizar el programa se cerrara el fichero. `fclose(pfichero)`
+Por último, el usuario puede cerrar sesión y además de finalizar el programa se cerrará el fichero usando `fclose(pfichero)`
 
 **5.**	**Ejemplo del programa:**
 * En un primer momento, el programa tiene dos opciones, registro de un nuevo usuario o iniciar sesión.   
