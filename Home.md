@@ -1,10 +1,12 @@
 Welcome to the twQ103_1920-twq103-app-banco wiki!
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/logo.png)
 
-**1.**	**Introducción:** nuestro proyecto consiste en una aplicación de un banco que contará con múltiples funciones a disposición de todo aquel que cuente con un usuario en nuestra App. 
+**1.**	**Introducción:** 
+Nuestro proyecto consiste en una aplicación de un banco que contará con múltiples funciones a disposición de todo aquel que cuente con un usuario en nuestra App. 
 En un primer momento, el programa ofrece la opción de registro o inicio de sesión. Todos los usuarios se irán guardando en un fichero “clientes.txt”.
 Una vez introducido el usuario, el cliente tendrá acceso al resto de funciones del programa. Entre las que están: comprobar el saldo actual, realizar transferencias, pedir un préstamo, cambiar su pin o cerrar sesión.
 A continuación, adjuntamos un diagrama que explica el funcionamiento del trabajo. 
+
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/DIAGRAMA%20INFOR1.png)
 
 **2.**	**Objetivos:**                                      
@@ -20,8 +22,11 @@ A continuación, adjuntamos un diagrama que explica el funcionamiento del trabaj
 **3.**	**Uso de librerías y otros recursos:**
 -Usamos la librería ` #include <stdlib.h>` para cambiar el color del texto a la hora de ejecutar el programa, dentro del código del programa, en la función main se intorduce `system("color 6")`. Nosotras hemos usado "color 6" ya que queríamos que las letras estuviesen en un tono amarillo, y pegase con el logo. 
 Con la misma librería podemos borrar la pantalla escribiendo dentro del main ` system("cls")`.
+
 -Usamos la librería `#include <Windows.h>` para esperar un subproceso durante un tiempo específico, y escribimos dentro del main `Sleep(3000)`, en este caso hemos puesto 3000, pero este número puede variar dependiendo de lo que desees.
+
 -Usamos la librería `#include <string.h>` para comparar cadenas de caracteres con un strcmp, como en el siguiente ejemplo: `Uexistente=strcmp(cuenta[n].usuario, cuenta[j].usuario);`
+
 -Para limpiar el buffer usamos el ` fflush(stdin)` 
 
 **4.**	**Funciones y ficheros:**
@@ -75,23 +80,32 @@ void banner(){
 }
 ```
 **5.**	**Ejemplo del programa:**
-* En un primer momento, el programa tiene dos opciones, registro de un nuevo usuario o iniciar sesión.                                                                                          
+* En un primer momento, el programa tiene dos opciones, registro de un nuevo usuario o iniciar sesión.   
+                                                                                       
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO1_inicioregistro.PNG)
+
 -Registro de usuario: el programa irá imprimiendo una serie de campos, que deberán ser rellenados para que el programa continue con el registro. Los campos serán los siguientes: nombre de usuario, nombre, apellidos, DNI y un PIN. Cada vez que uno de los campos no sea introducido correctamente el propio programa repetirá el proceso de dicho campo hasta que este sea introducido como se pide.
 También se le pedirá al usuario que introduzca el saldo que quiere tener disponible en la App.
 Una vez finalizado el registro los datos de nombre de usuario, PIN y saldo serán introducidos en el fichero “clientes.txt”.
+
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO2_registro.PNG)
 
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO8_ficheroinicial.png)
 
 -Inicio de sesión: el programa pedirá los campos de nombre de usuario y PIN y comprobará si los datos introducidos por teclado coinciden con alguna de las líneas de nuestro fichero “clientes.txt”. En el caso de coincidir aparecerá un banner de bienvenida; de lo contrario, si la entrada por teclado no coincide con ninguna de las filas del fichero repetirá el proceso de inicio de sesión un máximo de tres veces. Después de los tres intentos volverá a la opción de elegir Registro o Inicio de sesión.
+
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO3_inicio.PNG)
+
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO4_bienvenida.PNG)
+
 * En segundo lugar se imprimirá el menú de opciones, el cual consta de 5 opciones como se muestra a continuación:
+
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO5_menu.PNG)
 
 -En el caso que el usuario decida la primera opción, le saldrá por pantalla su saldo actual, a continuación, le vuelve a llevar al menú de opciones por si desea realizar otra operación. 
+
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO6_menusaldo.PNG)
+
 -Si elige realizar una transferencia, le aparecerá por pantalla los diferentes usuarios a los que puede realizar dicha transferencia, estos usuarios han sido previamente introducidos en un fichero llamado clientes.txt. Una vez introducido el usuario, deberá introducir la cantidad de dinero que desea ingresarle, esta transferencia se realizará con éxito siempre y cuando el usuario disponga en su cuenta dicha cantidad, en el caso de no tenerlo, podrá introducir una nueva cantidad. Al realizar dicha transferencia le aparecerá un mensaje con su saldo actual.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO9_transferencia.png)
