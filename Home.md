@@ -32,6 +32,7 @@ Con la misma librería podemos borrar la pantalla escribiendo dentro del main ` 
 -Para limpiar el buffer usamos el ` fflush(stdin)` 
 
 **4.**	**Funciones y ficheros:**
+
 En primer lugar, hemos asignado la función `int menu()` para que muestre el menú de opciones en diversas ocasiones sin que ocupe gran espacio en le programa y no sea redundante.
 ```
 int menu(){
