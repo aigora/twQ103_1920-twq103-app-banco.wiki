@@ -125,7 +125,7 @@ Por último, el usuario puede cerrar sesión y además de finalizar el programa 
 
 -Registro de usuario: el programa irá imprimiendo una serie de campos, que deberán ser rellenados para que el programa continue con el registro. Los campos serán los siguientes: nombre de usuario, nombre, apellidos, DNI y un PIN. Cada vez que uno de los campos no sea introducido correctamente el propio programa repetirá el proceso de dicho campo hasta que este sea introducido como se pide.
 También se le pedirá al usuario que introduzca el saldo que quiere tener disponible en la App.
-Una vez finalizado el registro los datos de nombre de usuario, PIN y saldo serán introducidos en el fichero “clientes.txt”.
+Una vez finalizado el registro, los datos de nombre de usuario, PIN y saldo serán introducidos en el fichero “clientes.txt”.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO2_registro.PNG)
 
@@ -133,7 +133,7 @@ En el fichero se irán guardando de la siguiente manera:
 
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO8_ficheroinicial.png)
 
--Inicio de sesión: el programa pedirá los campos de nombre de usuario y PIN y comprobará si los datos introducidos por teclado coinciden con alguna de las líneas de nuestro fichero “clientes.txt”. En el caso de coincidir aparecerá un banner de bienvenida; de lo contrario, si la entrada por teclado no coincide con ninguna de las filas del fichero repetirá el proceso de inicio de sesión un máximo de tres veces. Después de los tres intentos volverá a la opción de elegir Registro o Inicio de sesión.
+-Inicio de sesión: el programa pedirá los campos de nombre de usuario y el PIN, mas adelante comprobará si los datos introducidos por teclado coinciden con alguna de las líneas de nuestro fichero “clientes.txt”. En el caso de coincidir aparecerá un banner de bienvenida; de lo contrario, si la entrada por teclado no coincide con ninguna de las filas del fichero repetirá el proceso de inicio de sesión un máximo de tres veces. Después de los tres intentos volverá a la opción de elegir Registro o Inicio de sesión.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO3_inicio.PNG)
 
