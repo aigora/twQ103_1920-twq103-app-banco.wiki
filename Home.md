@@ -121,7 +121,7 @@ En el fichero se guarda de la siguiente manera:
 
 El usuario tendrá otra vez la opción de seguir realizando más operaciones, como pedir un préstamo al banco o cambiar su número PIN entre otras.
 
--En caso de elegir la opción 3, el programa le pedirá la cantidad de dinero que desea recibir en su cuenta, y le volverá a salir su salgo actual a continuación. En caso de querer comprobarlo, solo tendrá que elegir la opción 1 para saber su saldo actual, ya que el programa vuelve al menú de opciones.
+-En caso de elegir la opción 3, el programa le pedirá la cantidad de dinero que desea recibir en su cuenta, saliendo a continuación su saldo actual. En caso de querer comprobarlo, solo tendrá que elegir la opción 1, ya que el programa vuelve al menú de opciones.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO11_prestamo.png)
 
@@ -129,7 +129,7 @@ En el fichero se guarda de la siguiente manera:
 
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO12_ficheroprestamo.png)
 
--Si desea cambiar su PIN, solo tendrá que elegir la opción 4, donde le pedirá su PIN actual, con un máximo de 3 intentos, en el caso de haber introducido mal dicho PIN 3 veces, el programa se cerrará. En cambio, si es introducido correctamente, se le pedirá que ponga un nuevo PIN un número de dos veces para comprobar que es ese el que desea tener, y se realizará dicha acción. 
+-Si desea cambiar su PIN, tendrá que elegir la opción 4, donde le pedirá su PIN actual, con un máximo de 3 intentos, en el caso de haber introducido mal 3 veces dicho PIN, el programa se cerrará. En cambio, si es introducido correctamente, se le pedirá que ponga un nuevo PIN un número de dos veces para comprobar que es ese el que desea tener, y se realizará dicha acción. 
 
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO13_cambioPIN.png)
 
