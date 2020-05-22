@@ -85,29 +85,29 @@ void banner(){
 **5.**	**Ejemplo del programa:**
 * En un primer momento, el programa tiene dos opciones, registro de un nuevo usuario o iniciar sesión.   
                                                                                        
-![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO1_inicioregistro.PNG)
+![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO1_inicioregistro.PNG)
 
 -Registro de usuario: el programa irá imprimiendo una serie de campos, que deberán ser rellenados para que el programa continue con el registro. Los campos serán los siguientes: nombre de usuario, nombre, apellidos, DNI y un PIN. Cada vez que uno de los campos no sea introducido correctamente el propio programa repetirá el proceso de dicho campo hasta que este sea introducido como se pide.
 También se le pedirá al usuario que introduzca el saldo que quiere tener disponible en la App.
 Una vez finalizado el registro los datos de nombre de usuario, PIN y saldo serán introducidos en el fichero “clientes.txt”.
 
-![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO2_registro.PNG)
+![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO2_registro.PNG)
 
 ![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO8_ficheroinicial.png)
 
 -Inicio de sesión: el programa pedirá los campos de nombre de usuario y PIN y comprobará si los datos introducidos por teclado coinciden con alguna de las líneas de nuestro fichero “clientes.txt”. En el caso de coincidir aparecerá un banner de bienvenida; de lo contrario, si la entrada por teclado no coincide con ninguna de las filas del fichero repetirá el proceso de inicio de sesión un máximo de tres veces. Después de los tres intentos volverá a la opción de elegir Registro o Inicio de sesión.
 
-![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO3_inicio.PNG)
+![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO3_inicio.PNG)
 
-![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO4_bienvenida.PNG)
+![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO4_bienvenida.PNG)
 
 * En segundo lugar se imprimirá el menú de opciones, el cual consta de 5 opciones como se muestra a continuación:
 
-![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO5_menu.PNG)
+![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO5_menu.PNG)
 
 -En el caso que el usuario decida la primera opción, le saldrá por pantalla su saldo actual, a continuación, le vuelve a llevar al menú de opciones por si desea realizar otra operación. 
 
-![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO6_menusaldo.PNG)
+![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO6_menusaldo.PNG)
 
 -Si elige realizar una transferencia, le aparecerá por pantalla los diferentes usuarios a los que puede realizar dicha transferencia, estos usuarios han sido previamente introducidos en un fichero llamado clientes.txt. Una vez introducido el usuario, deberá introducir la cantidad de dinero que desea ingresarle, esta transferencia se realizará con éxito siempre y cuando el usuario disponga en su cuenta dicha cantidad, en el caso de no tenerlo, podrá introducir una nueva cantidad. Al realizar dicha transferencia le aparecerá un mensaje con su saldo actual.
 
@@ -137,5 +137,5 @@ En el fichero se guarda de la siguiente manera:
 
 -Si el usuario ya no desea realizar más operaciones, siempre tendrá la opción de cerrar sesión y salir del programa.
 
-![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/IMAGENES/FOTO7_cerrarsesion.PNG)
+![](https://github.com/aigora/twQ103_1920-twq103-app-banco/blob/master/Images/FOTO7_cerrarsesion.PNG)
 
